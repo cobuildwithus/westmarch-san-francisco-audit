@@ -1,0 +1,12 @@
+{
+  "slug": "san-francisco-audit",
+  "nodeId": "san-francisco-audit",
+  "title": "San Francisco spending audit",
+  "shortLabel": "San Francisco audit",
+  "question": "Where does San Francisco's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-san-francisco-audit",
+  "benchmarkToolsSha": null
+}
