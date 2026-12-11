@@ -1,0 +1,74 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no%2Cdepartment_code%2Cdepartment%2Cprime_contractor%2Cproject_team_supplier%2Cproject_team_constituent%2Ccontract_title%2Ccontract_type%2Cpurchasing_authority%2Cterm_start_date%2Cterm_end_date%2Cagreed_amt%2Cpmt_amt%2Cconsumed_amt%2Cremaining_amt%2Cdata_as_of&%24where=contract_no+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29+OR+upper%28prime_contractor%29+like+%27%25OVER%25DRIVE%25%27+OR+upper%28project_team_supplier%29+like+%27%25OVER%25DRIVE%25%27&%24order=contract_no%2Cproject_team_constituent%2Cproject_team_supplier&%24limit=1000",
+    "sha256": "4260b4e51de8f59d511bb7f6a5493c69b8f4d6ce03de8312307a4d410291bfaa",
+    "fetchReceiptId": "1209a810e377c7aaa3d02443aacb9231983dd5346ba8a537158023d96d86858d"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=contract_number%2Cdepartment_code%2Cvendor%2Cfiscal_year%2Cdata_as_of%2Cvoucher%2Cpurchase_order%2Cvouchers_paid%2Cvouchers_pending%2Cvouchers_pending_retainage&%24where=contract_number+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29&%24order=contract_number%2Cfiscal_year%2Cdata_as_of%2Cvoucher%2Cpurchase_order%2Cvouchers_paid%2Cvouchers_pending%2Cvouchers_pending_retainage&%24limit=10000",
+    "sha256": "efd21a458cd5d4b3c08621a50b947071b0a2c1a69b4034df2ff2b3346881f791",
+    "fetchReceiptId": "86119716a7f85f4813573dd7a3056ad830a7a72bb8c112c2429079870973d55a"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=contract_number%2Cfiscal_year%2Ccount%28%2A%29+as+line_count%2Csum%28vouchers_paid%29+as+paid&%24where=department_code%3D%27LIB%27+and+vendor%3D%27OVERDRIVE+INC%27&%24group=contract_number%2Cfiscal_year&%24order=contract_number%2Cfiscal_year&%24limit=1000",
+    "sha256": "0b19026fb5fec363eee41636a4b05488de36f15d55865f7d4f5de03d18e319a8",
+    "fetchReceiptId": "10532f19b97eb4b9aaa7642cda343254b941b10b1b0d3b7d8e81cd6e6ade64a3"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/ite2-5y3b.json?%24select=contractdate%2Ccontractdescription&%24where=%28contractdescription+like+%27%25PeopleSoft%25%27+and+contractdescription+like+%27%259.118%28b%29%25%27%29+OR+%28contractdescription+like+%27%258672B%25%27+and+contractdescription+like+%27%25ten+million+dollar+purchasing+limit%25%27%29&%24order=contractdate%2Ccontractdescription&%24limit=50",
+    "sha256": "814a4cc730e7f84155a6ef679531b9f1662873e2632efeaad1be0972382e3ed2",
+    "fetchReceiptId": "b0865ee75783e88f39668d12abf5b11ff2e76fe8ac46e6ae96697294562a07ac"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/ite2-5y3b.json?%24select=count%28%2A%29+as+historical_filings&%24where=upper%28contractorname%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contractorname%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contractorname%29+like+%27%25OVER-DRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVER-DRIVE%25%27+OR+upper%28amendmentdescription%29+like+%27%25OVERDRIVE%25%27+OR+upper%28amendmentdescription%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28amendmentdescription%29+like+%27%25OVER-DRIVE%25%27+OR+bidrfpnumber+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29+OR+contractdescription+like+%27%251000003092%25%27+OR+contractdescription+like+%27%251000009712%25%27+OR+contractdescription+like+%27%251000020535%25%27+OR+contractdescription+like+%27%251000026717%25%27+OR+contractdescription+like+%27%251000036145%25%27&%24limit=10",
+    "sha256": "ac19e349e130458fcbff0f727de8094a874f52c983fe946e09c7ee82e43a595d",
+    "fetchReceiptId": "ec4fefe1c3c9f74d01429adbaebc2963e3b41cd85f3874b80c1e6f8fc18d5cce"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/jfh2-v623.json?%24select=count%28%2A%29+as+current_filings&%24where=upper%28contractor_name%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contractor_name%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contractor_name%29+like+%27%25OVER-DRIVE%25%27+OR+upper%28contract_description%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contract_description%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contract_description%29+like+%27%25OVER-DRIVE%25%27+OR+upper%28amendment_description%29+like+%27%25OVERDRIVE%25%27+OR+upper%28amendment_description%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28amendment_description%29+like+%27%25OVER-DRIVE%25%27+OR+bid_rfp_number+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29+OR+contract_description+like+%27%251000003092%25%27+OR+contract_description+like+%27%251000009712%25%27+OR+contract_description+like+%27%251000020535%25%27+OR+contract_description+like+%27%251000026717%25%27+OR+contract_description+like+%27%251000036145%25%27&%24limit=10",
+    "sha256": "35d27ea2ae7f771809c79be65cab0eb253611a933ec5248977a1db853d99455d",
+    "fetchReceiptId": "571eb1b12ca830bf304e372452a9a0930572bb8032379d0e60b6bdd556ad3cd8"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/wjvm-98qr.json?%24select=count%28%2A%29+as+paper_filings&%24where=upper%28contractorname%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contractorname%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contractorname%29+like+%27%25OVER-DRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVERDRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVER+DRIVE%25%27+OR+upper%28contractdescription%29+like+%27%25OVER-DRIVE%25%27+OR+contractdescription+like+%27%251000003092%25%27+OR+contractdescription+like+%27%251000009712%25%27+OR+contractdescription+like+%27%251000020535%25%27+OR+contractdescription+like+%27%251000026717%25%27+OR+contractdescription+like+%27%251000036145%25%27&%24limit=10",
+    "sha256": "3be4ac83f409f7de121363e34cc178a09e49690e6e399fa3f39be93f5e560c2b",
+    "fetchReceiptId": "d99c0ac821d22509cb56cbc212efb8eae5b89ffe10e977007559de3a00e19923"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cubx-fb3q.json?%24select=dataset_id%2Cfieldname%2Ccolumn_description&%24where=%28dataset_id+in+%28%27cqi5-hm2d%27%2C%27n9pm-xkyq%27%29+and+fieldname+in+%28%27agreed_amt%27%2C%27pmt_amt%27%2C%27consumed_amt%27%2C%27remaining_amt%27%2C%27data_as_of%27%2C%27vouchers_paid%27%2C%27vouchers_pending%27%2C%27vouchers_pending_retainage%27%2C%27contract_number%27%2C%27voucher%27%2C%27fiscal_year%27%29%29+OR+%28dataset_id%3D%27p5r5-fd7g%27+and+fieldname+in+%28%27encumbrance_balance%27%2C%27purchase_order_date%27%29%29&%24order=dataset_id%2Cfieldname&%24limit=100",
+    "sha256": "ac766c7d7c644329e8a8a90a8f18cf8620ccce7f754863006e88e0cfd8211929",
+    "fetchReceiptId": "990dad3ab121cbd60c11aaa05d1c51f365cc63bee3fe4e4b85abbf363bc08831"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cubx-fb3q.json?%24select=dataset_id%2Casset_description&%24where=dataset_id+in+%28%27cqi5-hm2d%27%2C%27n9pm-xkyq%27%29+and+fieldname%3D%27data_as_of%27&%24order=dataset_id&%24limit=10",
+    "sha256": "7f121a9eb027a3b6c856076260ee59e1f2fbcd9879c86ff67ce99820c9a00a43",
+    "fetchReceiptId": "bca77729e82e04d7f4907abdaa3ba49d70704dc08190d28ca0d35f1e815b1ff7"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=contract_number%2Cdepartment_code%2Cvendor%2Cpurchase_order%2Cpurchase_order_date%2Cfiscal_year%2Csub_object%2Cencumbrance_balance%2Cvouchers_paid%2Cvouchers_pending%2Cvouchers_pending_retainage&%24where=contract_number+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29&%24order=contract_number%2Cpurchase_order%2Cfiscal_year%2Cpurchase_order_date%2Cencumbrance_balance%2Cvouchers_paid&%24limit=1000",
+    "sha256": "2e9cdf4ccdde5364a4fdb73a570d4e7a392bbf460cb9c3f49ba6e66a49bca3e5",
+    "fetchReceiptId": "f3bc4ed0ef25fec8ce8eb42628ceb0b6b7bb86f78d7ba4efc4c0ad84b81852c7"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/ebsh-uavg.json?%24select=agreement_no%2Cagreement_title%2Ccommodity_code%2Ccommodity_title%2Ccount%28%2A%29+as+line_count&%24where=agreement_no+in+%28%271000003092%27%2C%271000009712%27%2C%271000020535%27%2C%271000026717%27%2C%271000036145%27%29&%24group=agreement_no%2Cagreement_title%2Ccommodity_code%2Ccommodity_title&%24order=agreement_no%2Cagreement_title%2Ccommodity_code%2Ccommodity_title&%24limit=100",
+    "sha256": "d3bd8f6595a058e60409b8476b76023f03fad3bfaed5e2cd4a5f886e51385612",
+    "fetchReceiptId": "77f9699416170c4871ff80cdddda1cdfda8695e93cb942c97026046766333f75"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no%2Ccontract_type%2Cproject_team_constituent%2Cagreed_amt%2Cpmt_amt%2Cconsumed_amt%2Cremaining_amt&%24where=project_team_constituent%3D%27Prime+Contractor%27+and+upper%28contract_type%29+like+%27%25CONSTRUCTION%25%27+and+agreed_amt%3C0+and+pmt_amt%3D0&%24order=contract_no%2Cagreed_amt%2Cconsumed_amt%2Cremaining_amt&%24limit=1",
+    "sha256": "e2762751077a07d8b17d508e2c10c1002066795a841c335aa907c0d529b02459",
+    "fetchReceiptId": "d5e67c1e10201fed0e5b4cd1f2c2c1e9d7722439dc550479f588cd325cb1a63c"
+  }
+]
