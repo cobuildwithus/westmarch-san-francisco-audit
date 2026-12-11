@@ -1,0 +1,16 @@
+{
+  "id": "n_01m9jsp73efx8qag0we5mkqq31",
+  "parent": "san-francisco-audit",
+  "kind": "result",
+  "title": "Two city contracts capped at $9.9M, just under the $10M Board approval line, were paid over $10M",
+  "claimedState": "supported",
+  "targets": [
+    "uri:san-francisco-audit:supplier-contracts/1000022021"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  }
+}
