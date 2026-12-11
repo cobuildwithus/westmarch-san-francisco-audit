@@ -1,0 +1,14 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Cdepartment_code%2Cdepartment%2Cvendor%2Cvoucher%2Cpurchase_order%2Ccontract_number%2Ccharacter%2Cobject%2Csub_object%2Cprogram%2Cfund%2Cvouchers_paid%2Cvouchers_pending%2Cvouchers_pending_retainage%2Cdata_as_of&%24where=department_code%3D%27MTA%27+AND+fiscal_year+IN+%28%272024%27%2C%272025%27%2C%272026%27%29+AND+vendor%3D%27CityBase+Inc.%27&%24order=fiscal_year%2Cvoucher%2Cpurchase_order%2Cfund%2Csub_object%2Cvouchers_paid&%24limit=10000",
+    "sha256": "df4a0f253c7cdfe617d9837dedd9699406177841fdafbf3a55039abad1c7a9e5",
+    "fetchReceiptId": "640a5cb3a06783ce1bab38c659a82cf46e5bc573325fd67e587756cb3b0f4340"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no%2Ccontract_title%2Cprime_contractor%2Cproject_team_supplier%2Cproject_team_constituent%2Cdepartment_code%2Cdepartment%2Cterm_start_date%2Cterm_end_date%2Ccontract_type%2Cpurchasing_authority&%24where=upper%28prime_contractor%29+LIKE+%27%25CITYBASE%25%27+OR+upper%28project_team_supplier%29+LIKE+%27%25CITYBASE%25%27&%24order=contract_no%2Cproject_team_constituent%2Cproject_team_supplier&%24limit=1000",
+    "sha256": "0f0784da46bcecc4dadbe100ab52a961fc30110459dfcb97cadb105faaa9ef81",
+    "fetchReceiptId": "46bce0fbd0a9a5a001b161badca95d56583530910378f7f7c2c20df30ece3585"
+  }
+]

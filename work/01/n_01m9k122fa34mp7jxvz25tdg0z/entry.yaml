@@ -1,0 +1,27 @@
+{
+  "id": "n_01m9k122fa34mp7jxvz25tdg0z",
+  "parent": "san-francisco-audit",
+  "kind": "result",
+  "title": "MTA recorded $12.3 million in CityBase card fees without a purchase order number",
+  "shortLabel": "CityBase card fees",
+  "claimedState": "supported",
+  "targets": [
+    "uri:san-francisco-audit:socrata:n9pm-xkyq",
+    "uri:san-francisco-audit:socrata:cqi5-hm2d",
+    "uri:san-francisco-audit:vendor:citybase-inc",
+    "uri:san-francisco-audit:dept:mta"
+  ],
+  "tags": [
+    "vendor-payments",
+    "purchase-orders",
+    "direct-payments",
+    "card-processing-fees"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  }
+}
