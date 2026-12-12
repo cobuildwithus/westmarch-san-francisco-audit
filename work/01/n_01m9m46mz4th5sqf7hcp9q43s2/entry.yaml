@@ -1,0 +1,39 @@
+{
+  "id": "n_01m9m46mz4th5sqf7hcp9q43s2",
+  "parent": "n_01m9k8dev36gc8gkxpdasq9enx",
+  "kind": "result",
+  "title": "Did the Public Library pay more than its $9.99 million OverDrive award?",
+  "shortLabel": "Library license payment check",
+  "targets": [
+    "uri:san-francisco-audit:library:commodity-order-to-voucher-reconciliation",
+    "uri:san-francisco-audit:dept:lib",
+    "uri:san-francisco-audit:contract:1000020535",
+    "uri:san-francisco-audit:socrata:ebsh-uavg",
+    "uri:san-francisco-audit:socrata:p5r5-fd7g"
+  ],
+  "tags": [
+    "supplier-contracts",
+    "library",
+    "electronic-collection"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "ruled_out",
+  "scope": {
+    "unit": "purchase_orders",
+    "checked": 33
+  },
+  "artifactMeta": {
+    "handoff": {
+      "status": "ready",
+      "target": "uri:san-francisco-audit:library:po-0000687815-reservation-history",
+      "cheapestTest": "Compare line changes and the tax or allowance fields on order 0000687815 with its completed vouchers.",
+      "killCondition": "A documented reservation or release accounts for the $49,730.45 difference, or revised vouchers invalidate the paid total."
+    }
+  }
+}

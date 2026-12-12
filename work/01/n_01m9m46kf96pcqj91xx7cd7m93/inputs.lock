@@ -1,0 +1,50 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Csub_object_code%2Csub_object%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines%2Ccount%28distinct+vendor%29+as+names&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Csub_object_code%2Csub_object%2Cpayee&%24order=fiscal_year%2Csub_object_code%2Csub_object%2Cpayee&%24limit=5000",
+    "sha256": "8e45ccfd9b926cd2eca5b2448fcfa6f8351ddaeefe09b108dba4200928851b70",
+    "fetchReceiptId": "667964bf14fabac23abfb4d05fd90aeefe5b65e2e052c32eba12016950c81b7b"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Csub_object_code%2Csub_object%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines%2Ccount%28distinct+vendor%29+as+names&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Csub_object_code%2Csub_object%2Cpayee&%24order=fiscal_year%2Csub_object_code%2Csub_object%2Cpayee&%24limit=5000",
+    "sha256": "7251c602a56e8e85c63961f683f329f0ff796d387d72c002d2cd217ae0f4f34a",
+    "fetchReceiptId": "08290df5223a701a91cd11b0dcf5dbe856705cae782eba582728ccfc845b85de"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines%2Ccount%28distinct+vendor%29+as+names%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+credits%2Csum%28case%28contract_number+is+null%2Cvouchers_paid%2Ctrue%2C0%29%29+as+unlinked&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year&%24order=fiscal_year&%24limit=5000",
+    "sha256": "a0341ea649590aa4af3df33b74ac1d986c6a38dd2dfe0a6778d547427809ed69",
+    "fetchReceiptId": "60cda3e55da16ce259c1032715751c3ee90e9a346ee2e2d76e3e7341f950dab7"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines%2Ccount%28distinct+vendor%29+as+names&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27+and+%28upper%28vendor%29+like+%27%25OVER%25DRIVE%25%27+or+upper%28vendor%29+like+%27%25MIDWEST%25TAPE%25%27%29&%24group=fiscal_year%2Cpayee&%24order=fiscal_year%2Cpayee&%24limit=5000",
+    "sha256": "4318175c88f2e0fa6de761791195bb4f0b3bd7b84a88bb9d457e9def74b40f64",
+    "fetchReceiptId": "67fca1779d56fcd9dbb94960c924fd85d1369ea5f9ec8aaca4c91e1b6beedb59"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cubx-fb3q.json?%24select=dataset_id%2Cfieldname%2Ccolumn_description&%24where=dataset_id+in+%28%27p5r5-fd7g%27%2C%27n9pm-xkyq%27%2C%27ebsh-uavg%27%2C%27cqi5-hm2d%27%29+and+fieldname+in+%28%27purchase_order%27%2C%27purchase_order_date%27%2C%27po_dt%27%2C%27post_date_original%27%2C%27post_date_current%27%2C%27fiscal_year%27%2C%27voucher%27%2C%27data_as_of%27%2C%27encumbered_amount%27%2C%27encumbrance_balance%27%2C%27vouchers_paid%27%2C%27pmt_amt%27%2C%27consumed_amt%27%2C%27agreed_amt%27%2C%27remaining_amt%27%2C%27purchase_order_line%27%29&%24order=dataset_id%2Cfieldname&%24limit=150",
+    "sha256": "2591798fa6cf7fccd8ae4136d9021305d6396a63464da6d75dc3616025e48fc9",
+    "fetchReceiptId": "0c47d968e945d9a1b0656cd71b2111cb64a1778fd04c25d5acde25ce4dd17d34"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Ccase%28purchase_order+is+null%2C%27blank%27%2Cpurchase_order%3D%27Direct+Payments%27%2C%27direct%27%2Cpurchase_order+like+%27000%25%27%2C%27order%27%2Ctrue%2C%27other%27%29+as+route%2Ccount%28%2A%29+as+lines%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+credits&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Cpayee%2Croute&%24order=fiscal_year%2Cpayee%2Croute&%24limit=5000",
+    "sha256": "feda13cfad445b20cfb60ffc18121b0f500ce22490bef99641d16ef01149f1bd",
+    "fetchReceiptId": "e993915c003384e748cdba3158ad086f3369f6e5a3b746bb4e557b15e5f81c35"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccontract_number%2Cpurchase_order%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24order=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24limit=5000",
+    "sha256": "9c1dc8d580cb829cb3d28efb8615b4f24f1cd55489b15582bed4edbfb7bdb96a",
+    "fetchReceiptId": "023a88a0ccc19f05e9d4ce9a1c53f05e1ae5bb1fff540ca8f955809e9b43b250"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Ccontract_number%2Cpurchase_order%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24order=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24limit=5000",
+    "sha256": "2c274cdf67f3ee5419360d0696261980a549015517a1c04db03691ceec8e243a",
+    "fetchReceiptId": "c471ceea8f8d872f4ef78bbb2458059118ac6aa57b56a5e76568c72fc5dc4a36"
+  }
+]
