@@ -1,0 +1,23 @@
+{
+  "id": "n_01m9p0aqfcyv09tjn2v6kc4kmp",
+  "parent": "san-francisco-audit",
+  "kind": "result",
+  "title": "Most apparent contract overpayments reflect subcontractor shares",
+  "targets": [
+    "uri:san-francisco-audit:pattern:prime-payments-above-prime-allocation",
+    "uri:san-francisco-audit:socrata:cqi5-hm2d",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "tags": [
+    "supplier-contracts",
+    "subcontractors",
+    "vouchers"
+  ]
+}
