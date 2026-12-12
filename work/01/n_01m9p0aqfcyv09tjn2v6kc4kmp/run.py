@@ -15,7 +15,7 @@ from urllib.parse import parse_qs, urlsplit
 TOL = 1.0  # dollars
 INP = Path("/inputs")
 OUT = Path("/out")
-OUT.mkdir(parents=True, exist_ok=True)
+assert OUT.is_dir()
 
 # ---------------------------------------------------------------- inputs
 team_rows, prime_attr, voucher_rows, voucher_lists = None, None, [], []
@@ -177,6 +177,11 @@ dept_table = [
     for d, (n, x) in sorted(dept.items(), key=lambda kv: -kv[1][1])
 ]
 
+bands = []
+for lo, hi, lab in [(0, 1e4, "under $10k"), (1e4, 1e5, "$10k-$100k"), (1e5, 1e6, "$100k-$1M"), (1e6, 1e12, "$1M and up")]:
+    g = [r for r in b3 if lo < r["voucher_excess_over_award"] <= hi]
+    bands.append({"band": lab, "contracts": len(g), "voucher_excess_over_award_usd": round(sum(r["voucher_excess_over_award"] for r in g), 2)})
+
 data_as_of = sorted({r.get("data_as_of", "")[:10] for r in prime_attr if r.get("data_as_of")})
 
 result = {
@@ -203,6 +208,7 @@ result = {
         "B2_vouchers_within_award": "residual excess in the register only; voucher ledger total is within the whole award",
         "B3_vouchers_also_exceed_award": "both register and voucher ledger exceed the whole recorded award; unresolved (amendments not in these data)",
     },
+    "b3_excess_bands": bands,
     "b3_by_department": dept_table,
     "b3_top10": [
         {k: r[k] for k in ("contract_no", "department_code", "prime_contractor", "term_start", "term_end", "whole_award", "register_prime_paid", "voucher_paid", "voucher_excess_over_award", "voucher_fy")}
