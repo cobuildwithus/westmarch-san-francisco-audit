@@ -1,0 +1,39 @@
+{
+  "id": "n_01m9m4nz2m70t9q5036zkd231d",
+  "parent": "n_01m9k8dev36gc8gkxpdasq9enx",
+  "kind": "result",
+  "title": "San Francisco’s order summary shows $30.77 million for one $170,000 museum voucher",
+  "shortLabel": "One voucher and 25 summary rows",
+  "targets": [
+    "uri:san-francisco-audit:controller:direct-payments-contract-multiplicity",
+    "uri:san-francisco-audit:socrata:p5r5-fd7g",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq",
+    "uri:san-francisco-audit:dept:aam",
+    "uri:san-francisco-audit:voucher:0004545301"
+  ],
+  "tags": [
+    "vendor-payments",
+    "purchase-orders",
+    "direct-payments"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "supported",
+  "scope": {
+    "unit": "department_year_groups",
+    "checked": 484
+  },
+  "artifactMeta": {
+    "handoff": {
+      "status": "ready",
+      "target": "uri:san-francisco-audit:controller:aam-fy2018-535990-direct-payment-export",
+      "cheapestTest": "Compare the transformation keys or a revised order export for AAM account 535990 in FY2018 with voucher 0004545301.",
+      "killCondition": "Documented nonadditive allocations or distinct supporting vouchers explain all 25 rows and establish a valid total."
+    }
+  }
+}

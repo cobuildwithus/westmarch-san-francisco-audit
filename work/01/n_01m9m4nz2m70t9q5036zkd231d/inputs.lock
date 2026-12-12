@@ -1,0 +1,110 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=fiscal_year&%24order=fiscal_year&%24limit=5000",
+    "sha256": "5ebcf5b5b14226249265b0f141cfdf742816559408005c30c95ce95cdbff40c6",
+    "fetchReceiptId": "eca35da3fe9c5e434df39cac3368cd7c47248095e54560e893e4281ca36ce696"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=fiscal_year&%24order=fiscal_year&%24limit=5000",
+    "sha256": "61ea3bff509eafc7f09857539c3e349d06238a7a50aaf2b2cb437dd26efd5535",
+    "fetchReceiptId": "f1de14860b26cee6d9b2321d4a0e171a95797c820fc55225f749e534adacffa3"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=contract_number%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=contract_number&%24order=contract_number&%24limit=5000",
+    "sha256": "bcafa61bfe09c89c77159f597770ce0f13e1cd36a01bceccbfa5cd500b1b6cee",
+    "fetchReceiptId": "464cbf858ff610ce040a8bd33b152e9a28fcf2e1128d0e8338090f8b3c3a2dc4"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Cdepartment_code%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=fiscal_year%2Cdepartment_code&%24order=fiscal_year%2Cdepartment_code&%24limit=5000",
+    "sha256": "0bcec18ba3887fbcc127183780e85a8dc711a909d5cf86d2265ae42e910ea522",
+    "fetchReceiptId": "a1cd9e04b6f87fb3b60ddcfe48a48cefd2f49d140642c507d724f126218c8634"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Cdepartment_code%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=fiscal_year%2Cdepartment_code&%24order=fiscal_year%2Cdepartment_code&%24limit=5000",
+    "sha256": "fd5920509444007388dc7fa5bf98a3fa0f682d604c5fb2465eedf41e65968414",
+    "fetchReceiptId": "7a62896706615cfd8195a63157df5447c4833d9f1f07fd1e2c9ad1e8179695a9"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Cdepartment_code%2Ccontract_number%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27&%24group=fiscal_year%2Cdepartment_code%2Ccontract_number&%24order=fiscal_year%2Cdepartment_code%2Ccontract_number&%24limit=20000",
+    "sha256": "5ad6c978bd09b8ad093fbfcbc40e6009965527bffc6a58b1ca8bc11a70dcd519",
+    "fetchReceiptId": "9f7a53a24d8324096a877d0a67232dc150f51b858135205b8492cfd5fd70a017"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Ccount%28%2A%29+as+rows%2Ccount%28distinct+contract_number%29+as+contracts%2Csum%28vouchers_paid%29+as+paid%2Csum%28case%28vouchers_paid%3C0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+negative%2Csum%28case%28vouchers_paid%3E0%2Cvouchers_paid%2Ctrue%2C0%29%29+as+positive&%24where=purchase_order+like+%27000%25%27+and+fiscal_year+between+%272018%27+and+%272026%27&%24group=fiscal_year&%24order=fiscal_year&%24limit=5000",
+    "sha256": "daf3ca66d0c33d8e3853204c412f6d6f73d10cd86ed3bcf13232df5cb18abf35",
+    "fetchReceiptId": "cd689acf698dfc1616b14d65464965f82ca88ee13002e25449ae9bcd17e0700b"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no%2Cdepartment_code%2Cproject_team_constituent%2Cagreed_amt%2Cterm_start_date%2Cterm_end_date%2Cpmt_amt%2Cdata_as_of&%24where=contract_no+in+%28%271000001664%27%2C%271000001959%27%2C%271000003560%27%2C%271000007655%27%2C%271000010859%27%2C%271000011041%27%2C%271000014107%27%2C%271000015809%27%2C%271000017973%27%2C%271000017986%27%2C%271000018269%27%2C%271000018425%27%2C%271000028165%27%2C%271000028269%27%2C%271000031208%27%2C%271000031879%27%2C%271000032036%27%2C%271000033753%27%2C%271000039075%27%29+and+project_team_constituent%3D%27Prime+Contractor%27&%24order=contract_no%2Cdepartment_code%2Cterm_start_date&%24limit=10000",
+    "sha256": "f3e9ebba67d96d4a91cdec3f895fd122a41be31476e64f114e6348d869818f72",
+    "fetchReceiptId": "a129b9ffd027892c961acfc0e927fbb5ff0af72dad1374f7ec1db1b973416866"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccount%28%2A%29+as+rows%2Csum%28vouchers_paid%29+as+paid%2Cmax%28data_loaded_at%29+as+latest&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order+like+%27000%25%27&%24group=fiscal_year&%24order=fiscal_year&%24limit=5000",
+    "sha256": "3f8acd2eea0e696cdec97e2daaba1735b18b5f45d7334e71b75889bfd81e48d4",
+    "fetchReceiptId": "7969e1fa2b6bc434251a25ac9b569b7efd2b6576d985dd411ce6fa886d4b98e4"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cubx-fb3q.json?%24select=dataset_id%2Casset_description&%24where=dataset_id+in+%28%27p5r5-fd7g%27%2C%27n9pm-xkyq%27%29+and+fieldname%3D%27data_as_of%27&%24order=dataset_id&%24limit=10",
+    "sha256": "43933984a1b2d7f1ad9e955f694a99797b92a2e13e04b2b41f111c2738e491cd",
+    "fetchReceiptId": "b5781e3c5324fadd4f12dc8cc420d15d81c2ac54443cf648200b8019efc8487f"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cubx-fb3q.json?%24select=dataset_id%2Cfieldname%2Ccolumn_description&%24where=dataset_id+in+%28%27p5r5-fd7g%27%2C%27n9pm-xkyq%27%2C%27ebsh-uavg%27%2C%27cqi5-hm2d%27%29+and+fieldname+in+%28%27purchase_order%27%2C%27purchase_order_date%27%2C%27po_dt%27%2C%27post_date_original%27%2C%27post_date_current%27%2C%27fiscal_year%27%2C%27voucher%27%2C%27data_as_of%27%2C%27encumbered_amount%27%2C%27encumbrance_balance%27%2C%27vouchers_paid%27%2C%27pmt_amt%27%2C%27consumed_amt%27%2C%27agreed_amt%27%2C%27remaining_amt%27%2C%27purchase_order_line%27%29&%24order=dataset_id%2Cfieldname&%24limit=150",
+    "sha256": "2591798fa6cf7fccd8ae4136d9021305d6396a63464da6d75dc3616025e48fc9",
+    "fetchReceiptId": "ea83d63965ee2e488e3bfea1e518feeb3808525742dd887275314c17e2b81db6"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccontract_number%2Cpurchase_order%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24order=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24limit=5000",
+    "sha256": "9c1dc8d580cb829cb3d28efb8615b4f24f1cd55489b15582bed4edbfb7bdb96a",
+    "fetchReceiptId": "023a88a0ccc19f05e9d4ce9a1c53f05e1ae5bb1fff540ca8f955809e9b43b250"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Ccontract_number%2Cpurchase_order%2Ccase%28vendor%3D%27MIDWEST+TAPE+LLC%27%2C%27MT%27%2Cvendor%3D%27OVERDRIVE+INC%27%2C%27OD%27%2Ctrue%2C%27Other%27%29+as+payee%2Csum%28vouchers_paid%29+as+paid%2Ccount%28%2A%29+as+lines&%24where=department_code%3D%27LIB%27+and+fiscal_year+between+%272018%27+and+%272026%27+and+sub_object_code%3D%27549720%27&%24group=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24order=fiscal_year%2Ccontract_number%2Cpurchase_order%2Cpayee&%24limit=5000",
+    "sha256": "2c274cdf67f3ee5419360d0696261980a549015517a1c04db03691ceec8e243a",
+    "fetchReceiptId": "c471ceea8f8d872f4ef78bbb2458059118ac6aa57b56a5e76568c72fc5dc4a36"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=department_code%2Cdepartment%2Ccontract_number%2Cpurchase_order%2Cpurchase_order_date%2Cfiscal_year%2Csub_object_code%2Cvouchers_paid%2Cencumbrance_balance%2Cdata_as_of%2Cdata_loaded_at&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27+and+department_code%3D%27AAM%27&%24order=fiscal_year%2Ccontract_number%2Cpurchase_order_date%2Cvouchers_paid%2Csub_object_code&%24limit=500",
+    "sha256": "44ed2f9f77409abbc257ef6d2260d1eb9329b9363c90c6d80db13777c1f103de",
+    "fetchReceiptId": "71c81326deae85e457836845b39e4e09897577d7324301cac9b46abceb289a1e"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=department_code%2Cdepartment%2Ccontract_number%2Cpurchase_order%2Cfiscal_year%2Csub_object_code%2Cvoucher%2Cvouchers_paid%2Cdata_as_of%2Cdata_loaded_at&%24where=fiscal_year+between+%272018%27+and+%272026%27+and+purchase_order%3D%27Direct+Payments%27+and+department_code%3D%27AAM%27&%24order=fiscal_year%2Cvoucher%2Cvouchers_paid%2Csub_object_code&%24limit=500",
+    "sha256": "226f48c163c149bf0f2a9a1dbe459f5c6b900f0193510b850742807a6cf9047b",
+    "fetchReceiptId": "e579a2edc32b4c26979ecca14c4a912e77fcf12071fe3c01d761bdde36349629"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.csv?%24query=SELECT+purchase_order%2C+department_code%2C+fiscal_year%2C+count%28%2A%29+AS+n%2C+sum%28vouchers_paid%29+AS+total+WHERE+purchase_order%3D%27Direct+Payments%27+AND+fiscal_year+%3E%3D+%272018%27+AND+fiscal_year+%3C%3D+%272026%27+GROUP+BY+purchase_order%2C+department_code%2C+fiscal_year+ORDER+BY+department_code%2Cfiscal_year+LIMIT+2000",
+    "sha256": "9555d28fa6c4a3cfbb2d7f931031380546e9f5042a62e97083886cee99696410",
+    "fetchReceiptId": "b1a88ecd4adcbfe494e3bf336b3819ef2e7580b853b98dabd62e5241b87e1c95"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/p5r5-fd7g.json?%24select=fiscal_year%2Ccase%28purchase_order%3D%27Direct+Payments%27%2C%27direct%27%2Cpurchase_order+like+%27000%25%27%2C%27numbered%27%2Ctrue%2C%27other%27%29+as+kind%2Ccount%28%2A%29+as+n%2Csum%28vouchers_paid%29+as+dollars%2Ccount%28distinct+contract_number%29+as+contracts%2Cmax%28data_loaded_at%29+as+loaded&%24where=fiscal_year+between+%272018%27+and+%272026%27&%24group=fiscal_year%2Ckind&%24order=fiscal_year%2Ckind&%24limit=5000",
+    "sha256": "2bf80f234790a63d18e7415465125eacb6d1f3a73ceb44b8dcad7e588d5cb62e",
+    "fetchReceiptId": "bcb3f6eed2def1b10403bed937d692bc8634981a7dd774142a63f5ec13f3b151"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year%2Ccase%28purchase_order%3D%27Direct+Payments%27%2C%27direct%27%2Cpurchase_order+like+%27000%25%27%2C%27numbered%27%2Ctrue%2C%27other%27%29+as+kind%2Ccount%28%2A%29+as+n%2Csum%28vouchers_paid%29+as+dollars%2Ccount%28distinct+contract_number%29+as+contracts%2Cmax%28data_loaded_at%29+as+loaded&%24where=fiscal_year+between+%272018%27+and+%272026%27&%24group=fiscal_year%2Ckind&%24order=fiscal_year%2Ckind&%24limit=5000",
+    "sha256": "f0848409c53a032d2155af09b9e3184ae2c48555b93d2afd520a0b5907e50f57",
+    "fetchReceiptId": "76e6941ad3d85822e7f39844e32bcc9d913b02a0789f824799de7e4286ac6ccc"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "id": "n_01m9m46kf96pcqj91xx7cd7m93",
+  "parent": "n_01m9k8dev36gc8gkxpdasq9enx",
+  "kind": "result",
+  "title": "Two suppliers received 67% of San Francisco’s library electronic collection payments in FY2026",
+  "shortLabel": "Digital collection spending",
+  "targets": [
+    "uri:san-francisco-audit:library:electronic-collection-vendor-shares-fy2018-fy2026",
+    "uri:san-francisco-audit:dept:lib",
+    "uri:san-francisco-audit:account:549720",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq"
+  ],
+  "tags": [
+    "vendor-payments",
+    "library",
+    "electronic-collection"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "supported",
+  "scope": {
+    "unit": "voucher_lines",
+    "checked": 5113
+  },
+  "artifactMeta": {
+    "handoff": {
+      "status": "ready",
+      "target": "uri:san-francisco-audit:library:electronic-collection-usage-adjusted-prices-fy2018-fy2026",
+      "cheapestTest": "Compare annual checkouts and license terms for both suppliers with account 549720 payments, allocating prepaid amounts over service periods.",
+      "killCondition": "Usage and license mix explain the shift with stable or falling prices per comparable use."
+    }
+  }
+}

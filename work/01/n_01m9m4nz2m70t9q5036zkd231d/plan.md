@@ -1,0 +1,3 @@
+# Direct payment reporting test
+
+A comparison of Library electronic collection payments found an identical set of contract numbers with repeated amounts for direct payments. Test all San Francisco departments in FY2018–26 for the same pattern. Count distinct contracts per fiscal year, compare multipliers and totals with the voucher ledger, and separate positive and negative entries. Include all years and missing records, with order-numbered Library rows as a control. The reporting hypothesis weakens if contract sets differ substantially, or if the repeated amounts have distinct matching voucher support. This is an exploratory investigation of reporting consistency. No control over the City accounting system or assertion about bank transfers is implied.

@@ -1,0 +1,39 @@
+{
+  "id": "n_01m9m3zjswhdkk97a6pdx3syns",
+  "parent": "n_01m9k8dev36gc8gkxpdasq9enx",
+  "kind": "result",
+  "title": "$4.33 million in library payments fall in fiscal years before the listed order dates",
+  "shortLabel": "Library order dates",
+  "targets": [
+    "uri:san-francisco-audit:library:license-handoffs-order-timing-and-remaining-balances",
+    "uri:san-francisco-audit:dept:lib",
+    "uri:san-francisco-audit:socrata:p5r5-fd7g",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq",
+    "uri:san-francisco-audit:socrata:ebsh-uavg"
+  ],
+  "tags": [
+    "supplier-contracts",
+    "library",
+    "purchase-orders"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "supported",
+  "scope": {
+    "unit": "voucher_lines",
+    "checked": 3132
+  },
+  "artifactMeta": {
+    "handoff": {
+      "status": "ready",
+      "target": "uri:san-francisco-audit:library:po-0000538146-authorization-history",
+      "cheapestTest": "Compare authorization and revision dates for order 0000538146 with its FY2022 invoices and the January 2023 posting.",
+      "killCondition": "An original order and revision history identify the later date as an administrative change, or corrected records eliminate the timing mismatch."
+    }
+  }
+}
