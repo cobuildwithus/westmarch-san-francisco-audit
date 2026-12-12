@@ -1,0 +1,43 @@
+{
+  "id": "n_01m9p1h87eqqdaa8erc63hfsbc",
+  "parent": "n_01m9k8dev36gc8gkxpdasq9enx",
+  "kind": "result",
+  "title": "Two $9.9 million city contracts were paid past their recorded award",
+  "shortLabel": "Staffing and rental contracts over award",
+  "claimedState": "supported",
+  "targets": [
+    "uri:san-francisco-audit:contract:1000022021",
+    "uri:san-francisco-audit:contract:1000021398",
+    "uri:san-francisco-audit:vendor:cross-country-staffing-inc",
+    "uri:san-francisco-audit:vendor:enterprise-rent-a-car-company-of-sf-llc",
+    "uri:san-francisco-audit:dept:dph",
+    "uri:san-francisco-audit:dept:adm",
+    "uri:san-francisco-audit:charter-9-118:near-threshold-awards",
+    "uri:san-francisco-audit:socrata:cqi5-hm2d",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq",
+    "uri:san-francisco-audit:socrata:p5r5-fd7g"
+  ],
+  "tags": [
+    "supplier-contracts",
+    "vendor-payments",
+    "contract-ceilings",
+    "change-order-creep",
+    "public-health",
+    "citywide-term-contracts"
+  ],
+  "artifactMeta": {
+    "handoff": {
+      "status": "ready",
+      "target": "uri:san-francisco-audit:contract:1000022021",
+      "cheapestTest": "Request the executed agreement, every amendment and any Board resolution for DPH contract 1000022021 (and OCA term contract TC68117 / 1000021398), then compare each amended not-to-exceed amount and its effective date with the cumulative paid column in excess_vouchers.csv.",
+      "killCondition": "An executed amendment (with Board approval where Charter 9.118(b) requires it) raised either ceiling to at least the paid total before the crossing dates, or the City documents that the excess was charged against the authority of another approved contract such as 1000014620."
+    }
+  },
+  "run": {
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64",
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  }
+}
