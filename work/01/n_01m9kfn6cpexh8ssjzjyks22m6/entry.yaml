@@ -1,0 +1,19 @@
+{
+  "id": "n_01m9kfn6cpexh8ssjzjyks22m6",
+  "parent": "n_01m9k122fa34mp7jxvz25tdg0z",
+  "kind": "result",
+  "title": "Citywide card-processor fees: Direct Payments vs purchase orders",
+  "shortLabel": "Citywide card-processor fees",
+  "claimedState": "supported",
+  "targets": [
+    "uri:san-francisco-audit:pattern:citywide-payment-processor-direct-payments",
+    "uri:san-francisco-audit:vendor:citybase-inc",
+    "uri:san-francisco-audit:socrata:n9pm-xkyq",
+    "uri:san-francisco-audit:socrata:cqi5-hm2d"
+  ],
+  "tags": ["vendor-payments", "direct-payments", "card-processing-fees", "purchase-orders"],
+  "run": {
+    "cmd": ["python3", "run.py"],
+    "image": "python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  }
+}

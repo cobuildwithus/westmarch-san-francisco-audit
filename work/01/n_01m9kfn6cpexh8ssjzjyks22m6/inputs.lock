@@ -1,0 +1,33 @@
+[
+  {
+    "archiveId": "r2",
+    "canonicalId": "3b3ebc10b527a7fed528f713cce9d218f2f1deac22717ad55f6d165f38845786",
+    "sha256": "3b3ebc10b527a7fed528f713cce9d218f2f1deac22717ad55f6d165f38845786",
+    "fetchReceiptId": "c1af0851bcc78d694815d84cc6a615d682194a79b34a69967bc019537ea2659a",
+    "sourceNodeId": "n_01m9k122fa34mp7jxvz25tdg0z"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year,department_code,department,vendor,voucher,purchase_order,contract_number,object,sub_object,fund,vouchers_paid,vouchers_pending,vouchers_pending_retainage,data_as_of&%24where=fiscal_year%20between%20'2020'%20and%20'2026'%20AND%20sub_object%20in%20('Bank%20Merchant%20Fee','Bank%20Service%20Fee','Credit%20Card%20Fee%20Capacity%20Chrgs','Credit%20Card%20Processing%20Fees')&%24order=fiscal_year,department_code,voucher,purchase_order,fund,sub_object,vouchers_paid&%24limit=50000",
+    "sha256": "734c2f1ea23152fd5f63037f240a86c8bf2e377bf05f7605533af96d95d1778c",
+    "fetchReceiptId": "a74052c7088fa77a57364e55d78f27f81df5cf00b21a1f75900f8b297d026c3b"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?%24select=fiscal_year,department_code,department,vendor,voucher,purchase_order,contract_number,object,sub_object,fund,vouchers_paid,vouchers_pending,vouchers_pending_retainage,data_as_of&%24where=((fiscal_year%20between%20'2020'%20and%20'2026'%20AND%20(upper(vendor)%20like%20'%25CITYBASE%25'%20OR%20upper(vendor)%20like%20'%25FIRST%20DATA%25'%20OR%20upper(vendor)%20like%20'%25FISERV%25'%20OR%20upper(vendor)%20like%20'%25ELAVON%25'%20OR%20upper(vendor)%20like%20'%25STRIPE%25'%20OR%20upper(vendor)%20like%20'SQUARE%25'%20OR%20upper(vendor)%20like%20'%25LINK2GOV%25'%20OR%20upper(vendor)%20like%20'%25OFFICIAL%20PAYMENT%25'%20OR%20upper(vendor)%20like%20'%25KUBRA%25'%20OR%20upper(vendor)%20like%20'%25PAYMENTUS%25'%20OR%20upper(vendor)%20like%20'%25PAYMENTECH%25'%20OR%20upper(vendor)%20like%20'%25HEARTLAND%25'%20OR%20upper(vendor)%20like%20'%25AMERICAN%20EXPRESS%25'%20OR%20upper(vendor)%20like%20'%25GLOBAL%20PAYMENT%25'%20OR%20upper(vendor)%20like%20'%25TSYS%25'%20OR%20upper(vendor)%20like%20'%25WORLDPAY%25'%20OR%20upper(vendor)%20like%20'%25PAYPAL%25'%20OR%20upper(vendor)%20like%20'%25MERCHANT%20SERVICES%25'))%20OR%20contract_number%20in%20('1000009944','1000013663','1000032495','1000009213','1000000219','1000035008'))%20AND%20NOT%20(fiscal_year%20between%20'2020'%20and%20'2026'%20AND%20sub_object%20in%20('Bank%20Merchant%20Fee','Bank%20Service%20Fee','Credit%20Card%20Fee%20Capacity%20Chrgs','Credit%20Card%20Processing%20Fees'))&%24order=fiscal_year,department_code,voucher,purchase_order,fund,sub_object,vouchers_paid&%24limit=50000",
+    "sha256": "042cdf759df76b949c78d844d99966daa1149323fa16b16c8cea0588285b6764",
+    "fetchReceiptId": "5d2d5ef128a58d826c6e667fba5b09dd43e75a4db516dd8a6e2bef77180d966f"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no,contract_title,prime_contractor,project_team_supplier,project_team_constituent,department_code,department,term_start_date,term_end_date,contract_type,purchasing_authority,agreed_amt,consumed_amt,pmt_amt,remaining_amt,data_as_of&%24where=upper(prime_contractor)%20like%20'%25CITYBASE%25'%20OR%20upper(prime_contractor)%20like%20'%25FIRST%20DATA%25'%20OR%20upper(prime_contractor)%20like%20'%25FISERV%25'%20OR%20upper(prime_contractor)%20like%20'%25ELAVON%25'%20OR%20upper(prime_contractor)%20like%20'%25STRIPE%25'%20OR%20upper(prime_contractor)%20like%20'SQUARE%25'%20OR%20upper(prime_contractor)%20like%20'%25LINK2GOV%25'%20OR%20upper(prime_contractor)%20like%20'%25OFFICIAL%20PAYMENT%25'%20OR%20upper(prime_contractor)%20like%20'%25KUBRA%25'%20OR%20upper(prime_contractor)%20like%20'%25PAYMENTUS%25'%20OR%20upper(prime_contractor)%20like%20'%25PAYMENTECH%25'%20OR%20upper(prime_contractor)%20like%20'%25HEARTLAND%25'%20OR%20upper(prime_contractor)%20like%20'%25AMERICAN%20EXPRESS%25'%20OR%20upper(prime_contractor)%20like%20'%25GLOBAL%20PAYMENT%25'%20OR%20upper(prime_contractor)%20like%20'%25TSYS%25'%20OR%20upper(prime_contractor)%20like%20'%25WORLDPAY%25'%20OR%20upper(prime_contractor)%20like%20'%25PAYPAL%25'%20OR%20upper(prime_contractor)%20like%20'%25MERCHANT%20SERVICES%25'%20OR%20contract_no%20in%20('1000009944','1000013663','1000032495','1000009213','1000000219','1000035008','1000003167','1000003766','1000010124','1000010126','1000011148','1000021466','1000021467','1000023606','1000028028','1000028449')&%24order=contract_no,project_team_constituent,project_team_supplier&%24limit=1000",
+    "sha256": "a829a6640239ed87cbcd9d34af3597fc3c30e940d62905d9700dba3730077948",
+    "fetchReceiptId": "36f63f73e36ef494b19d183bece6afe0c3063af26894b1672f788594b0156ba9"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?%24select=contract_no,contract_title,prime_contractor,project_team_supplier,project_team_constituent,department_code,department,term_start_date,term_end_date,contract_type,purchasing_authority,agreed_amt,consumed_amt,pmt_amt,remaining_amt,data_as_of&%24where=upper(project_team_supplier)%20like%20'%25CITYBASE%25'%20OR%20upper(project_team_supplier)%20like%20'%25FIRST%20DATA%25'%20OR%20upper(project_team_supplier)%20like%20'%25FISERV%25'%20OR%20upper(project_team_supplier)%20like%20'%25ELAVON%25'%20OR%20upper(project_team_supplier)%20like%20'%25STRIPE%25'%20OR%20upper(project_team_supplier)%20like%20'SQUARE%25'%20OR%20upper(project_team_supplier)%20like%20'%25LINK2GOV%25'%20OR%20upper(project_team_supplier)%20like%20'%25OFFICIAL%20PAYMENT%25'%20OR%20upper(project_team_supplier)%20like%20'%25KUBRA%25'%20OR%20upper(project_team_supplier)%20like%20'%25PAYMENTUS%25'%20OR%20upper(project_team_supplier)%20like%20'%25PAYMENTECH%25'%20OR%20upper(project_team_supplier)%20like%20'%25HEARTLAND%25'%20OR%20upper(project_team_supplier)%20like%20'%25AMERICAN%20EXPRESS%25'%20OR%20upper(project_team_supplier)%20like%20'%25GLOBAL%20PAYMENT%25'%20OR%20upper(project_team_supplier)%20like%20'%25TSYS%25'%20OR%20upper(project_team_supplier)%20like%20'%25WORLDPAY%25'%20OR%20upper(project_team_supplier)%20like%20'%25PAYPAL%25'%20OR%20upper(project_team_supplier)%20like%20'%25MERCHANT%20SERVICES%25'&%24order=contract_no,project_team_constituent,project_team_supplier&%24limit=1000",
+    "sha256": "95b14a8ea945dff8d2bd8ad86061bcb55f070908957d0687580762cff5d45d34",
+    "fetchReceiptId": "df4770a5f6d193436fb6fc8badffbc58fe9b4a9ccf02866b6f2a234b982bab71"
+  }
+]
