@@ -1,0 +1,20 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?$where=contract_no%20in(%271000022021%27,%271000021398%27)&$order=contract_no&$limit=50",
+    "sha256": "0a099d3bd7fe8e6a35098d563ccecdfc938d78b333505f8d1f8a58ac2394fa6f",
+    "fetchReceiptId": "e9f5b2c029a8e12b001f2b12b2f6aa903eaaa958e4b9a6679afdbaf1e19662bf"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/n9pm-xkyq.json?$select=contract_number,fiscal_year,department,vendor,sum(vouchers_paid)%20as%20paid,count(*)%20as%20lines&$where=contract_number%20in(%271000022021%27,%271000021398%27)&$group=contract_number,fiscal_year,department,vendor&$order=contract_number,fiscal_year,department&$limit=500",
+    "sha256": "f65d0bc5327b01c936216b7903e958969763a6708bd18e8f40e58187d5ddf561",
+    "fetchReceiptId": "d5ba0374d5ca0c67bdc831489064066b9b1950279873a283978bfa9768b9795c"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.sf.gov/resource/cqi5-hm2d.json?$select=contract_no,department,max(prime_contractor)%20as%20prime,max(contract_title)%20as%20title,sum(agreed_amt)%20as%20agreed,sum(pmt_amt)%20as%20paid,count(*)%20as%20n&$group=contract_no,department&$having=sum(agreed_amt)%20%3E=%209000000%20AND%20sum(agreed_amt)%20%3C%2010000000&$order=contract_no&$limit=5000",
+    "sha256": "1c8bb64775d6194d73bc1de8bbb1bb65f95a7f8eb59ddd3573124ef8b457eba9",
+    "fetchReceiptId": "c559badcf465301b96f711f803026ecc2a25e28cd0b02a91d2add7c7d874d6a7"
+  }
+]
